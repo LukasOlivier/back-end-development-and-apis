@@ -1,0 +1,13 @@
+{
+  "name": "build-a-prime-number-checker-module",
+  "version": "1.0.0",
+  "description": "prim number  checker",
+  "license": "ISC",
+  "author": "Lukas O",
+  "type": "commonjs",
+  "main": "index.js",
+  "keywords": ["prime"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
